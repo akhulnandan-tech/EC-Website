@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Product Details — Premium Store" />
+  <title>Product — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/pages/product.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <div class="container">
+      <div class="breadcrumb" id="breadcrumb"><a href="/">Home</a><span class="separator">/</span><a href="/shop">Shop</a><span class="separator">/</span><span class="current" id="breadcrumb-product">Loading...</span></div>
+      <div class="product-detail" id="product-detail"><!-- loaded via JS --></div>
+      <div class="product-tabs">
+        <div class="tabs" id="product-tabs">
+          <button class="tab-btn active" data-tab="description">Description</button>
+          <button class="tab-btn" data-tab="specifications">Specifications</button>
+          <button class="tab-btn" data-tab="reviews">Reviews</button>
+        </div>
+        <div class="tab-content active" id="tab-description"></div>
+        <div class="tab-content" id="tab-specifications"></div>
+        <div class="tab-content" id="tab-reviews"></div>
+      </div>
+      <section class="section">
+        <h3 style="margin-bottom: var(--space-6);">Related Products</h3>
+        <div class="grid grid-4" id="related-products"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module" src="/js/pages/product.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/pages/admin.css" />
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a href="/" class="admin-brand"><span style="width: 24px; height: 24px; background: var(--primary); color: white; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 14px;">P</span>Admin</a>
+      <nav class="admin-nav">
+        <div class="admin-nav__item active" data-target="dashboard">📊 Dashboard</div>
+        <div class="admin-nav__item" data-target="products">🛍️ Products</div>
+        <div class="admin-nav__item" data-target="orders">📦 Orders</div>
+        <div class="admin-nav__item" data-target="users">👥 Users</div>
+        <div class="admin-nav__item" data-target="categories">📁 Categories</div>
+      </nav>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-header">
+        <div class="admin-header__title" id="admin-page-title">Dashboard Overview</div>
+        <div class="admin-header__actions">
+          <button class="btn btn-ghost" id="theme-toggle" style="font-size: 1.2rem;">🌙</button>
+          <a href="/" class="btn btn-outline btn-sm">View Store</a>
+        </div>
+      </header>
+
+      <div class="admin-content" id="admin-content">
+        <!-- Dashboard Section -->
+        <section class="admin-section active" id="sec-dashboard">
+          <div class="stat-cards">
+            <div class="stat-card"><div class="stat-card__title">Total Revenue</div><div class="stat-card__value" id="stat-revenue">₹0</div></div>
+            <div class="stat-card"><div class="stat-card__title">Total Orders</div><div class="stat-card__value" id="stat-orders">0</div></div>
+            <div class="stat-card"><div class="stat-card__title">Total Products</div><div class="stat-card__value" id="stat-products">0</div></div>
+            <div class="stat-card"><div class="stat-card__title">Total Users</div><div class="stat-card__value" id="stat-users">0</div></div>
+          </div>
+          <div class="admin-table-wrapper">
+            <div class="admin-table-header"><h4>Recent Orders</h4></div>
+            <table class="admin-table">
+              <thead><tr><th>Order ID</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th></tr></thead>
+              <tbody id="recent-orders-tbody"><tr><td colspan="5" class="text-center">Loading...</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="admin-section" id="sec-products">
+          <div class="admin-table-wrapper">
+            <div class="admin-table-header">
+              <h4>Manage Products</h4>
+              <button class="btn btn-primary btn-sm" onclick="window.showProductModal()">+ Add Product</button>
+            </div>
+            <table class="admin-table">
+              <thead><tr><th>Product</th><th>Price</th><th>Stock</th><th>Category</th><th>Actions</th></tr></thead>
+              <tbody id="products-tbody"><tr><td colspan="5" class="text-center">Loading...</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Other sections placeholders (Orders, Users, Categories) -->
+        <section class="admin-section" id="sec-orders">
+          <div class="admin-table-wrapper">
+            <div class="admin-table-header"><h4>Manage Orders</h4></div>
+            <table class="admin-table">
+              <thead><tr><th>Order ID</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th><th>Actions</th></tr></thead>
+              <tbody id="all-orders-tbody"><tr><td colspan="6" class="text-center">Loading...</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-section" id="sec-users">
+          <div class="admin-table-wrapper">
+            <div class="admin-table-header"><h4>Manage Users</h4></div>
+            <table class="admin-table">
+              <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th><th>Actions</th></tr></thead>
+              <tbody id="users-tbody"><tr><td colspan="5" class="text-center">Loading...</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-section" id="sec-categories">
+          <div class="admin-table-wrapper">
+            <div class="admin-table-header">
+              <h4>Manage Categories</h4>
+              <button class="btn btn-primary btn-sm" onclick="window.showCategoryModal()">+ Add Category</button>
+            </div>
+            <table class="admin-table">
+              <thead><tr><th>Name</th><th>Description</th><th>Actions</th></tr></thead>
+              <tbody id="categories-tbody"><tr><td colspan="3" class="text-center">Loading...</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+  
+  <script type="module" src="/js/pages/admin.js"></script>
+</body>
+</html>

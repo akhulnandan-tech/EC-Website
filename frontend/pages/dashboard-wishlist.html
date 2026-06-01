@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wishlist — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/pages/dashboard.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <div class="container">
+      <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+          <div class="dashboard-user">
+            <div class="dashboard-user__avatar" id="sidebar-avatar">U</div>
+            <div>
+              <div class="dashboard-user__name" id="sidebar-name">User Name</div>
+              <div class="dashboard-user__email" id="sidebar-email">user@example.com</div>
+            </div>
+          </div>
+          <nav class="dashboard-nav">
+            <a href="/dashboard" class="dashboard-nav__link">👤 My Profile</a>
+            <a href="/dashboard/orders" class="dashboard-nav__link">📦 My Orders</a>
+            <a href="/dashboard/wishlist" class="dashboard-nav__link active">❤️ Wishlist</a>
+            <a href="/dashboard/addresses" class="dashboard-nav__link">📍 Addresses</a>
+          </nav>
+        </aside>
+
+        <div class="dashboard-content">
+          <div class="dashboard-header">
+            <h2 class="dashboard-title">My Wishlist</h2>
+          </div>
+          <div class="grid grid-3" id="wishlist-container">
+            <!-- Loaded via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module" src="/js/pages/dashboard-wishlist.js"></script>
+</body>
+</html>

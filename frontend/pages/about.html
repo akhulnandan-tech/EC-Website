@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/layout.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <div class="hero" style="min-height: 50vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative;">
+      <div style="position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80') center/cover; opacity: 0.2;"></div>
+      <div class="container" style="position: relative; z-index: 1;">
+        <h1 class="hero__title">Our Story</h1>
+        <p class="hero__subtitle" style="margin: 0 auto;">Redefining premium shopping experiences since 2025.</p>
+      </div>
+    </div>
+    
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2" style="gap: var(--space-12); align-items: center;">
+          <div>
+            <h2 style="margin-bottom: var(--space-4);">Excellence in Every Detail</h2>
+            <p style="font-size: var(--text-lg); color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--space-6);">
+              At Premium Store, we believe that true luxury lies in the quality of the product and the experience of acquiring it. We source only the finest materials and work with visionary designers to bring you a collection that stands the test of time.
+            </p>
+            <p style="color: var(--text-secondary); line-height: 1.8;">
+              Our commitment to excellence is reflected in every aspect of our business, from the carefully curated products to our dedicated customer service team, ready to assist you at every step.
+            </p>
+          </div>
+          <div>
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Office" style="border-radius: var(--radius-2xl); box-shadow: var(--shadow-xl);" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Core Values</h2>
+          <p>The principles that guide everything we do</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card" style="padding: var(--space-8); text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: var(--space-4);">💎</div>
+            <h4 style="margin-bottom: var(--space-2);">Quality First</h4>
+            <p class="text-secondary">We never compromise on the quality of our products or our service.</p>
+          </div>
+          <div class="card" style="padding: var(--space-8); text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: var(--space-4);">🌍</div>
+            <h4 style="margin-bottom: var(--space-2);">Sustainability</h4>
+            <p class="text-secondary">Committed to ethical sourcing and reducing our environmental footprint.</p>
+          </div>
+          <div class="card" style="padding: var(--space-8); text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: var(--space-4);">🤝</div>
+            <h4 style="margin-bottom: var(--space-2);">Customer Centric</h4>
+            <p class="text-secondary">Your satisfaction is our priority. We're here to exceed expectations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module">
+    import { renderHeader } from '/js/components/header.js';
+    import { renderFooter } from '/js/components/footer.js';
+    document.addEventListener('DOMContentLoaded', () => { renderHeader(); renderFooter(); });
+  </script>
+</body>
+</html>

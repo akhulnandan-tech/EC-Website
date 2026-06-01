@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/pages/dashboard.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <div class="container">
+      <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+          <div class="dashboard-user">
+            <div class="dashboard-user__avatar" id="sidebar-avatar">U</div>
+            <div>
+              <div class="dashboard-user__name" id="sidebar-name">User Name</div>
+              <div class="dashboard-user__email" id="sidebar-email">user@example.com</div>
+            </div>
+          </div>
+          <nav class="dashboard-nav">
+            <a href="/dashboard" class="dashboard-nav__link active">👤 My Profile</a>
+            <a href="/dashboard/orders" class="dashboard-nav__link">📦 My Orders</a>
+            <a href="/dashboard/wishlist" class="dashboard-nav__link">❤️ Wishlist</a>
+            <a href="/dashboard/addresses" class="dashboard-nav__link">📍 Addresses</a>
+          </nav>
+        </aside>
+
+        <div class="dashboard-content">
+          <div class="dashboard-header">
+            <h2 class="dashboard-title">Profile Information</h2>
+          </div>
+          
+          <form id="profile-form" style="max-width: 500px;">
+            <div class="grid grid-2" style="gap: var(--space-4);">
+              <div class="form-group floating-input"><input type="text" id="firstName" class="form-input" placeholder=" " required /><label class="floating-label">First Name</label></div>
+              <div class="form-group floating-input"><input type="text" id="lastName" class="form-input" placeholder=" " required /><label class="floating-label">Last Name</label></div>
+            </div>
+            <div class="form-group floating-input"><input type="email" id="email" class="form-input" placeholder=" " required readonly style="background: var(--bg-tertiary); cursor: not-allowed;" /><label class="floating-label">Email Address (Cannot be changed)</label></div>
+            <button type="submit" class="btn btn-primary" id="update-btn">Update Profile</button>
+          </form>
+
+          <div class="dashboard-header" style="margin-top: var(--space-12);">
+            <h2 class="dashboard-title">Change Password</h2>
+          </div>
+          
+          <form id="password-form" style="max-width: 500px;">
+            <div class="form-group floating-input"><input type="password" id="currentPassword" class="form-input" placeholder=" " required /><label class="floating-label">Current Password</label></div>
+            <div class="form-group floating-input"><input type="password" id="newPassword" class="form-input" placeholder=" " required /><label class="floating-label">New Password</label></div>
+            <button type="submit" class="btn btn-secondary" id="pwd-update-btn">Update Password</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module" src="/js/pages/dashboard.js"></script>
+</body>
+</html>

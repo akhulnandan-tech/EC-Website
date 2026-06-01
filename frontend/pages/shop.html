@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop premium products — Browse, filter, and find exactly what you need." />
+  <title>Shop — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/pages/shop.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <section class="section" style="padding-top: var(--space-8);">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="/">Home</a><span class="separator">/</span><span class="current">Shop</span>
+        </div>
+
+        <div class="search-bar">
+          <span class="search-bar__icon">🔍</span>
+          <input type="text" id="search-input" placeholder="Search products..." />
+        </div>
+
+        <button class="btn btn-secondary sidebar-toggle" id="sidebar-toggle" style="margin-bottom: var(--space-4);">☰ Filters</button>
+
+        <div class="shop-layout">
+          <aside class="shop-sidebar" id="shop-sidebar">
+            <div class="sidebar-section">
+              <h4 class="sidebar-title">Categories</h4>
+              <div id="category-filters"><!-- loaded via JS --></div>
+            </div>
+            <div class="sidebar-section">
+              <h4 class="sidebar-title">Price Range</h4>
+              <div class="price-range">
+                <input type="range" id="price-range" min="0" max="100000" value="100000" step="500" />
+                <div class="price-range__values">
+                  <span>₹0</span><span id="price-max-label">₹100,000</span>
+                </div>
+              </div>
+            </div>
+            <div class="sidebar-section">
+              <button class="btn btn-primary" style="width:100%;" id="apply-filters">Apply Filters</button>
+              <button class="btn btn-ghost" style="width:100%; margin-top: var(--space-2);" id="clear-filters">Clear All</button>
+            </div>
+          </aside>
+
+          <div class="shop-main">
+            <div class="shop-controls">
+              <span class="shop-controls__count" id="product-count">Loading...</span>
+              <div class="shop-controls__sort">
+                <select id="sort-select">
+                  <option value="-createdAt">Newest First</option>
+                  <option value="price">Price: Low to High</option>
+                  <option value="-price">Price: High to Low</option>
+                  <option value="-rating">Top Rated</option>
+                  <option value="name">Name: A-Z</option>
+                </select>
+              </div>
+            </div>
+            <div id="active-filters" class="active-filters"></div>
+            <div class="grid grid-3" id="products-grid"></div>
+            <div id="pagination" class="pagination"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module" src="/js/pages/shop.js"></script>
+</body>
+</html>

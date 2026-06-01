@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium E-Commerce Store — Discover luxury products crafted with excellence. Shop electronics, fashion, accessories, and more." />
+  <title>Premium Store — Luxury E-Commerce Experience</title>
+
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/pages/home.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header"></header>
+
+  <main class="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero-section">
+      <div class="hero__content">
+        <div class="hero__text">
+          <span class="hero__tag">✨ New Collection 2025</span>
+          <h1 class="hero__title">
+            Elevate Your <span>Lifestyle</span>
+          </h1>
+          <p class="hero__subtitle">
+            Discover curated premium products that blend innovation with elegance.
+            Experience shopping reimagined with world-class quality.
+          </p>
+          <div class="hero__cta">
+            <a href="/shop" class="btn btn-primary btn-lg">Shop Now →</a>
+            <a href="/about" class="btn btn-outline btn-lg" style="border-color: rgba(255,255,255,0.3); color: white;">Learn More</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__image-wrapper">
+            <div style="width:100%; aspect-ratio:1; background: linear-gradient(135deg, rgba(var(--primary-rgb),0.3), rgba(0,206,201,0.2)); border-radius: var(--radius-2xl); display:flex; align-items:center; justify-content:center;">
+              <span style="font-size: 6rem;">🛍️</span>
+            </div>
+            <div class="hero__floating-card hero__floating-card--1">
+              <div style="font-weight:700; margin-bottom:4px;">🔥 Trending</div>
+              <div style="opacity:0.7; font-size: 0.8rem;">500+ new products</div>
+            </div>
+            <div class="hero__floating-card hero__floating-card--2">
+              <div style="font-weight:700; margin-bottom:4px;">⭐ Top Rated</div>
+              <div style="opacity:0.7; font-size: 0.8rem;">4.9/5 Reviews</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section" id="featured-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Products</h2>
+          <p>Handpicked premium products for the discerning customer</p>
+        </div>
+        <div class="grid grid-4" id="featured-products">
+          <!-- Products loaded via JS -->
+        </div>
+        <div style="text-align:center; margin-top: var(--space-8);">
+          <a href="/shop" class="btn btn-outline">View All Products →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories-section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop by Category</h2>
+          <p>Browse our curated collections</p>
+        </div>
+        <div class="category-grid" id="categories-grid">
+          <!-- Categories loaded via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value" data-count="10000">0</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="5000">0</div>
+            <div class="stat-label">Products</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="200">0</div>
+            <div class="stat-label">Premium Brands</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="99">0</div>
+            <div class="stat-label">% Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="section" id="trending-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Trending Now</h2>
+          <p>Most popular products this week</p>
+        </div>
+        <div class="grid grid-4" id="trending-products">
+          <!-- Products loaded via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Customers Say</h2>
+          <p>Real stories from real people</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"Absolutely incredible quality. The products exceeded my expectations in every way. Premium packaging and fast delivery!"</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">AK</div>
+              <div>
+                <div class="testimonial-card__name">Akash Kumar</div>
+                <div class="testimonial-card__role">Verified Buyer</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"Best online shopping experience I've ever had. The customer service is top-notch and the quality is unmatched."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">PS</div>
+              <div>
+                <div class="testimonial-card__name">Priya Sharma</div>
+                <div class="testimonial-card__role">Verified Buyer</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"Love the premium feel of everything — from the website to the product. Will definitely be ordering again!"</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">RV</div>
+              <div>
+                <div class="testimonial-card__name">Rahul Verma</div>
+                <div class="testimonial-card__role">Verified Buyer</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-card">
+          <h3>Stay in the Loop</h3>
+          <p>Subscribe to our newsletter for exclusive deals and new arrivals</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" class="form-input" placeholder="Enter your email" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer"></footer>
+
+  <script type="module" src="/js/pages/home.js"></script>
+</body>
+</html>

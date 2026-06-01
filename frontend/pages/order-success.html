@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Success — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/layout.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <div class="container section">
+      <div class="card" style="max-width: 600px; margin: 0 auto; text-align: center; padding: var(--space-12) var(--space-8);">
+        <div style="font-size: 5rem; color: var(--success); margin-bottom: var(--space-4);">🎉</div>
+        <h1 style="font-size: var(--text-3xl); margin-bottom: var(--space-4);">Order Confirmed!</h1>
+        <p style="color: var(--text-secondary); margin-bottom: var(--space-6);">Thank you for your premium purchase. Your order has been received and is being processed.</p>
+        <div style="background: var(--bg-secondary); border-radius: var(--radius-lg); padding: var(--space-4); margin-bottom: var(--space-8); display: inline-block; text-align: left;">
+          <p style="margin-bottom: var(--space-1);"><strong class="text-secondary">Order ID:</strong> <span id="order-id" style="font-family: monospace; font-weight: 700;"></span></p>
+        </div>
+        <div style="display: flex; gap: var(--space-4); justify-content: center;">
+          <a href="/shop" class="btn btn-outline">Continue Shopping</a>
+          <a href="/dashboard/orders" class="btn btn-primary">View Order</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module">
+    import { renderHeader } from '/js/components/header.js';
+    import { renderFooter } from '/js/components/footer.js';
+    document.addEventListener('DOMContentLoaded', () => {
+      renderHeader(); renderFooter();
+      const params = new URLSearchParams(window.location.search);
+      document.getElementById('order-id').textContent = params.get('id') || 'Unknown';
+    });
+  </script>
+</body>
+</html>

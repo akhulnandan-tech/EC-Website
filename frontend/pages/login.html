@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages/auth.css" />
+</head>
+<body>
+  <div class="auth-layout">
+    <div class="auth-visual">
+      <div class="auth-visual__content">
+        <h1 class="auth-visual__title">Welcome Back</h1>
+        <p class="auth-visual__subtitle">Log in to access your premium account, track orders, and discover new arrivals.</p>
+      </div>
+    </div>
+    <div class="auth-form-container">
+      <div class="auth-header">
+        <a href="/" class="auth-logo">
+          <span class="auth-logo-icon">P</span>
+          Premium Store
+        </a>
+        <h2 class="auth-title">Sign In</h2>
+        <p class="auth-subtitle">Enter your details to proceed</p>
+      </div>
+      <div class="auth-card">
+        <form id="login-form">
+          <div class="form-group floating-input">
+            <input type="email" class="form-input" id="email" placeholder=" " required />
+            <label class="floating-label">Email Address</label>
+          </div>
+          <div class="form-group floating-input">
+            <input type="password" class="form-input" id="password" placeholder=" " required />
+            <label class="floating-label">Password</label>
+          </div>
+          <div class="flex-between" style="margin-bottom: var(--space-6);">
+            <label class="filter-option" style="margin:0;">
+              <input type="checkbox" id="remember" /> Remember me
+            </label>
+            <a href="/forgot-password" style="font-size: var(--text-sm);">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;" id="submit-btn">Sign In</button>
+        </form>
+        <div class="auth-footer">
+          Don't have an account? <a href="/register">Register here</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/js/pages/login.js"></script>
+</body>
+</html>

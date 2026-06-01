@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/pages/cart.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <div class="container section">
+      <div class="checkout-steps">
+        <div class="step-item completed"><div class="step-circle">✓</div><span class="step-label">Cart</span></div>
+        <div class="step-item active"><div class="step-circle">2</div><span class="step-label">Details</span></div>
+        <div class="step-item"><div class="step-circle">3</div><span class="step-label">Payment</span></div>
+      </div>
+
+      <div class="cart-layout">
+        <div class="checkout-form">
+          <div class="checkout-section">
+            <h3 class="checkout-section__title">Shipping Address</h3>
+            <div id="address-list" class="address-grid" style="margin-bottom: var(--space-4);">
+              <!-- Loaded via JS -->
+            </div>
+            <button class="btn btn-outline btn-sm" id="btn-new-address">+ Add New Address</button>
+            
+            <form id="new-address-form" style="display: none; margin-top: var(--space-4);">
+              <div class="form-group floating-input"><input type="text" id="addr-street" class="form-input" placeholder=" " required /><label class="floating-label">Street Address</label></div>
+              <div class="grid grid-2" style="gap: var(--space-4);">
+                <div class="form-group floating-input"><input type="text" id="addr-city" class="form-input" placeholder=" " required /><label class="floating-label">City</label></div>
+                <div class="form-group floating-input"><input type="text" id="addr-state" class="form-input" placeholder=" " required /><label class="floating-label">State</label></div>
+              </div>
+              <div class="grid grid-2" style="gap: var(--space-4);">
+                <div class="form-group floating-input"><input type="text" id="addr-zip" class="form-input" placeholder=" " required /><label class="floating-label">Postal Code</label></div>
+                <div class="form-group floating-input"><input type="text" id="addr-country" class="form-input" placeholder=" " required /><label class="floating-label">Country</label></div>
+              </div>
+              <div class="form-group floating-input"><input type="text" id="addr-phone" class="form-input" placeholder=" " required /><label class="floating-label">Phone Number</label></div>
+              <button type="submit" class="btn btn-primary" id="save-address-btn">Save Address</button>
+            </form>
+          </div>
+
+          <div class="checkout-section">
+            <h3 class="checkout-section__title">Payment Method</h3>
+            <div class="payment-methods">
+              <label class="payment-method selected">
+                <input type="radio" name="paymentMethod" value="card" checked />
+                <span>Credit / Debit Card (Stripe)</span>
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="paymentMethod" value="paypal" />
+                <span>PayPal</span>
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="paymentMethod" value="cod" />
+                <span>Cash on Delivery</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="order-summary" id="checkout-summary">
+            <!-- Loaded via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module" src="/js/pages/checkout.js"></script>
+</body>
+</html>

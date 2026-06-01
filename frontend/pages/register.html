@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages/auth.css" />
+</head>
+<body>
+  <div class="auth-layout">
+    <div class="auth-visual">
+      <div class="auth-visual__content">
+        <h1 class="auth-visual__title">Join the Premium Experience</h1>
+        <p class="auth-visual__subtitle">Create an account to unlock exclusive offers, faster checkout, and personalized recommendations.</p>
+      </div>
+    </div>
+    <div class="auth-form-container">
+      <div class="auth-header">
+        <a href="/" class="auth-logo">
+          <span class="auth-logo-icon">P</span>
+          Premium Store
+        </a>
+        <h2 class="auth-title">Create Account</h2>
+        <p class="auth-subtitle">Fill in the details below to get started</p>
+      </div>
+      <div class="auth-card">
+        <form id="register-form">
+          <div class="grid grid-2" style="gap: var(--space-4);">
+            <div class="form-group floating-input">
+              <input type="text" class="form-input" id="firstName" placeholder=" " required />
+              <label class="floating-label">First Name</label>
+            </div>
+            <div class="form-group floating-input">
+              <input type="text" class="form-input" id="lastName" placeholder=" " required />
+              <label class="floating-label">Last Name</label>
+            </div>
+          </div>
+          <div class="form-group floating-input">
+            <input type="email" class="form-input" id="email" placeholder=" " required />
+            <label class="floating-label">Email Address</label>
+          </div>
+          <div class="form-group floating-input">
+            <input type="password" class="form-input" id="password" placeholder=" " required />
+            <label class="floating-label">Password</label>
+            <div class="password-strength"><div class="password-strength__bar" id="strength-bar"></div></div>
+            <div class="password-strength__text" id="strength-text"></div>
+          </div>
+          <div class="form-group floating-input">
+            <input type="password" class="form-input" id="passwordConfirm" placeholder=" " required />
+            <label class="floating-label">Confirm Password</label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: var(--space-4);" id="submit-btn">Create Account</button>
+        </form>
+        <div class="auth-footer">
+          Already have an account? <a href="/login">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/js/pages/register.js"></script>
+</body>
+</html>

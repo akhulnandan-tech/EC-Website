@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Addresses — Premium Store</title>
+  <link rel="stylesheet" href="/css/variables.css" /><link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" /><link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/pages/dashboard.css" />
+</head>
+<body>
+  <header class="header" id="header"></header>
+  <main class="main-content">
+    <div class="container">
+      <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+          <div class="dashboard-user">
+            <div class="dashboard-user__avatar" id="sidebar-avatar">U</div>
+            <div>
+              <div class="dashboard-user__name" id="sidebar-name">User Name</div>
+              <div class="dashboard-user__email" id="sidebar-email">user@example.com</div>
+            </div>
+          </div>
+          <nav class="dashboard-nav">
+            <a href="/dashboard" class="dashboard-nav__link">👤 My Profile</a>
+            <a href="/dashboard/orders" class="dashboard-nav__link">📦 My Orders</a>
+            <a href="/dashboard/wishlist" class="dashboard-nav__link">❤️ Wishlist</a>
+            <a href="/dashboard/addresses" class="dashboard-nav__link active">📍 Addresses</a>
+          </nav>
+        </aside>
+
+        <div class="dashboard-content">
+          <div class="dashboard-header">
+            <h2 class="dashboard-title">My Addresses</h2>
+            <button class="btn btn-primary btn-sm" id="btn-add-address">+ Add New</button>
+          </div>
+          
+          <div id="addresses-container" class="address-grid">
+            <!-- Loaded via JS -->
+          </div>
+
+          <!-- Add Address Form (Hidden) -->
+          <div id="address-form-container" style="display: none; margin-top: var(--space-8); padding-top: var(--space-8); border-top: 1px solid var(--divider);">
+            <h3 style="margin-bottom: var(--space-4);">Add New Address</h3>
+            <form id="address-form" style="max-width: 600px;">
+              <div class="form-group floating-input"><input type="text" id="addr-street" class="form-input" placeholder=" " required /><label class="floating-label">Street Address</label></div>
+              <div class="grid grid-2" style="gap: var(--space-4);">
+                <div class="form-group floating-input"><input type="text" id="addr-city" class="form-input" placeholder=" " required /><label class="floating-label">City</label></div>
+                <div class="form-group floating-input"><input type="text" id="addr-state" class="form-input" placeholder=" " required /><label class="floating-label">State</label></div>
+              </div>
+              <div class="grid grid-2" style="gap: var(--space-4);">
+                <div class="form-group floating-input"><input type="text" id="addr-zip" class="form-input" placeholder=" " required /><label class="floating-label">Postal Code</label></div>
+                <div class="form-group floating-input"><input type="text" id="addr-country" class="form-input" placeholder=" " required /><label class="floating-label">Country</label></div>
+              </div>
+              <div class="form-group floating-input"><input type="text" id="addr-phone" class="form-input" placeholder=" " required /><label class="floating-label">Phone Number</label></div>
+              <div style="margin-bottom: var(--space-4);">
+                <label class="filter-option"><input type="checkbox" id="addr-default" /> Set as default address</label>
+              </div>
+              <button type="submit" class="btn btn-primary" id="save-btn">Save Address</button>
+              <button type="button" class="btn btn-outline" id="cancel-btn">Cancel</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <script type="module" src="/js/pages/dashboard-addresses.js"></script>
+</body>
+</html>
